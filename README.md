@@ -1,4 +1,4 @@
-# ShittyStars-v13
+# LakeyCore v13
 
 A simple v13.283 core based on my LakeyStars V13
 
@@ -13,7 +13,9 @@ A simple v13.283 core based on my LakeyStars V13
 - Base core by [Tailsjs](https://github.com/tailsjs) — [nodebrawl-core repository](https://github.com/tailsjs/nodebrawl-core)
 - Packets help by [JordiHacc](https://github.com/Super-brawl-team)
 
-I used AI only to simplify the server. The original LakeyStars V13 server was also built using the NodeBrawl core.
+I used Claude, to simplify my server, So I don't know what the hell he did, I just know it's working
+
+(My original server was written using the Tails core as a base)
 
 IF YOU USE THIS, PLEASE GIVE PROPER CREDIT💔🥀
 
@@ -25,7 +27,7 @@ IF YOU USE THIS, PLEASE GIVE PROPER CREDIT💔🥀
 - Node.js 22.5.0
 - On Android, use Termux
 
-The server files are included in the repository root.
+
 
 ### On PC
 
