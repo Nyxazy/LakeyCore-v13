@@ -17,7 +17,7 @@ I used Claude, to simplify my server, So I don't know what the hell he did, I ju
 
 (My original server was written using the Tails core as a base)
 
-IF YOU USE THIS, PLEASE GIVE PROPER CREDIT💔🥀
+## IF YOU USE THIS, PLEASE GIVE PROPER CREDIT💔🥀
 
 ## TUTORIAL
 
