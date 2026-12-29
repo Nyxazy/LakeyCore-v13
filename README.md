@@ -6,6 +6,7 @@ A simple v13.283 core based on my LakeyStars V13
 
 - Profile
 - `battleEnd`
+- Boxes
 - Experimental Clubs
 
 ## CREDITS
