@@ -1,7 +1,7 @@
 {
-  "name": "v13-core-server",
+  "name": "LakeyCore",
   "version": "1.0.0",
-  "description": "Minimal V13 server",
+  "description": "idk vro🥀",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
