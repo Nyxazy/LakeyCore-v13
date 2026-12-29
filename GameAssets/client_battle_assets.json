@@ -1,0 +1,142 @@
+{
+  "apkSha256": "fce09d5bdc4e3c3bfe91260f1a9ce10c7d0a86e1fd667e7a132072fbf733302c",
+  "clientLibSha256": "8d7a7f463f68edb6f4618c706670477ea18730eacfd788ebd17f9734b5f8c578",
+  "referenceLibSha256": "782ca3ed0a404cb1a28a9b65808c5ef5a40e57d5ada5ead54ae01540bbeb87db",
+  "assets": {
+    "characters": {
+      "sha256": "e91ca51fd6852cd48074b44f86c0e280755b436cdb8f9401e3eefa32d0471812",
+      "columns": 98,
+      "rows": 73
+    },
+    "cards": {
+      "sha256": "ea16b9118bcd1869303972188aaa64db26e437e841cde2b432eeef441b36cc71",
+      "columns": 17,
+      "rows": 125
+    },
+    "skins": {
+      "sha256": "a725ddd9cd56a05c6335756892c2e06f08aa35d0d855282ffee68353fd1428ba",
+      "columns": 52,
+      "rows": 67
+    },
+    "skills": {
+      "sha256": "ba253a62ea1396c86c3e1c9b87fdc3c25d7284612410f63f302e1ab712910fed",
+      "columns": 44,
+      "rows": 72
+    },
+    "projectiles": {
+      "sha256": "0ad9abff745c922719544197b8999a65077ec371c3949209f8811acce5c355a7",
+      "columns": 71,
+      "rows": 75
+    },
+    "area_effects": {
+      "sha256": "eca1a4440cee58ca4af84845448ad94229c545bde69e140438cdbfdd8a39d73d",
+      "columns": 23,
+      "rows": 38
+    },
+    "items": {
+      "sha256": "ac379a2d7c293bd1a43b3e1d293f23672ce99332d813f37b6b9c23c91d76ec8d",
+      "columns": 16,
+      "rows": 15
+    },
+    "tiles": {
+      "sha256": "cb87528223249a03e40d86fb35999c31805e22b1c4734be846fbf337d48b6501",
+      "columns": 25,
+      "rows": 14
+    },
+    "globals": {
+      "sha256": "c09686a6e71c9991c6c6c6dea655ec4f46ebfff17c856a8d87e765668da18018",
+      "columns": 6,
+      "rows": 52
+    },
+    "locations": {
+      "sha256": "f56e78a75655c73fd37f25cc06c668897c8c6587d33e66e477b689ecf79fa9bb",
+      "columns": 24,
+      "rows": 69
+    },
+    "maps": {
+      "sha256": "f7cbde2f2e01f336164bab3508d521ab370dad5d386107dc5db7786136d91566",
+      "columns": 4,
+      "rows": 2192
+    },
+    "map_blocks": {
+      "sha256": "d35e7ac41950adeb9637caf8cecc1a4e28190beebcdd8846f0731f09b1222d4b",
+      "columns": 3,
+      "rows": 208
+    }
+  },
+  "characterIds": {
+    "ShotgunGirl": 0,
+    "Gunslinger": 1,
+    "BullDude": 2,
+    "RocketGirl": 3,
+    "TrickshotDude": 4,
+    "Cactus": 5,
+    "Barkeep": 6,
+    "Mechanic": 7,
+    "Shaman": 8,
+    "TntDude": 9,
+    "Luchador": 10,
+    "Undertaker": 11,
+    "Crow": 12,
+    "DeadMariachi": 13,
+    "BowDude": 14,
+    "Sniper": 15,
+    "MinigunDude": 16,
+    "BlackHole": 17,
+    "BarrelBot": 18,
+    "ArtilleryDude": 19,
+    "HammerDude": 20,
+    "HookDude": 21,
+    "ClusterBombDude": 22,
+    "Ninja": 23,
+    "Animal": 24,
+    "TutorialDummy": 25,
+    "TutorialDummy2": 26,
+    "MechanicTurret": 27,
+    "HealingStation": 28,
+    "Safe1": 29,
+    "Safe2": 30,
+    "Safe3": 31,
+    "Safe4": 32,
+    "ExplodingBarrel": 33,
+    "PoisonBarrel": 34,
+    "ShamanPet": 35,
+    "BoneThrowerPet": 36,
+    "LaserBall": 37,
+    "LootBox": 38,
+    "TutorialDummy3": 39,
+    "ArtilleryDudeTurret": 40,
+    "CoopMeleeEnemy1": 41,
+    "CoopMeleeEnemy2": 42,
+    "CoopMeleeEnemy3": 43,
+    "CoopMeleeEnemy4": 44,
+    "CoopFastMeleeEnemy1": 45,
+    "CoopFastMeleeEnemy2": 46,
+    "CoopFastMeleeEnemy3": 47,
+    "CoopFastMeleeEnemy4": 48,
+    "CoopRangedEnemy1": 49,
+    "CoopRangedEnemy2": 50,
+    "CoopRangedEnemy3": 51,
+    "CoopRangedEnemy4": 52,
+    "ShotgunGirlPet": 53,
+    "BlackHolePet": 54,
+    "CoopBoss1": 55,
+    "CoopBoss2": 56,
+    "CoopBoss3": 57,
+    "TutorialExplodingBarrel": 58,
+    "EventModifierBoss": 59,
+    "RaidBoss": 60,
+    "RaidBossMeleeEnemy1": 61,
+    "RaidBossMeleeEnemy2": 62,
+    "RaidBossMeleeEnemy3": 63,
+    "RaidBossMeleeEnemy4": 64,
+    "RaidBossFastMeleeEnemy1": 65,
+    "RaidBossFastMeleeEnemy2": 66,
+    "RaidBossFastMeleeEnemy3": 67,
+    "RaidBossFastMeleeEnemy4": 68,
+    "RaidBossRangedEnemy1": 69,
+    "RaidBossRangedEnemy2": 70,
+    "RaidBossRangedEnemy3": 71,
+    "RaidBossRangedEnemy4": 72
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "v13-core-server",
+  "version": "1.0.0",
+  "description": "Minimal V13 server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test tests/core.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "optionalDependencies": {
+    "koffi": "^2.16.3",
+    "better-sqlite3": "^12.11.1"
+  }
+}
